@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+/* Makes the website have a black background */
+body {
+  background-color: black;
+}
+/* gives the main headline style */
+header {
+  font-size: 50px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  margin: 15px 10px;
+  text-align: center;
+  color: floralwhite;
+}
+/* edits the paragraph and it's title/header */
+.lego_words {
+  margin: auto;
+  width: 50%;
+  font-size: 22px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  font-weight: light;
+  color: white;
+}
+/* gives all the images the circle and other changes */
+img {
+  border-radius: 50%;
+  border: 2px solid white;
+  width: 400px;
+  height: 250px;
+  max-width: 1080px;
+  max-height: 720px;
+}
+/*  list */
+.Lego_bricks_list {
+  text-align: center;
+  margin: auto;
+  padding: 20px;
+}
+#lego_title {
+  text-align: center;
+  font-size: 21px;
+  color: floralwhite;
+}
+
+/* gives the different pictures and titles their own coloured borders */
+.Red_lego {
+  margin: auto;
+  border: groove rgb(147, 0, 0) 8px;
+}
+.Green_lego {
+  margin: auto;
+  border: groove rgb(0, 72, 0) 8px;
+}
+.Yellow_lego {
+  margin: auto;
+  border: groove rgb(195, 195, 0) 8px;
+}
+.Blue_lego {
+  margin: auto;
+  border: groove rgb(0, 0, 201) 8px;
+}
+.White_lego {
+  margin: auto;
+  border: groove rgba(255, 255, 255, 0.925) 8px;
+}
